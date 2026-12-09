@@ -1,6 +1,14 @@
 # Hey, I'm Khutso Takalo 👋
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Khutso-Takalo&color=blue](https://komarev.com/ghpvc/?username=Khutso-Takalo\&color=blue)" alt="Profile views"/>   \<a href="[https://www.linkedin.com/in/khutso-takalo-2996b2251](https://www.linkedin.com/in/khutso-takalo-2996b2251)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:khutsotakalo1\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Khutso-Takalo&color=blue" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/khutso-takalo-2996b2251">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:khutsotakalo1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
@@ -17,7 +25,6 @@ I'm particularly interested in software development and web applications. I'm al
 ### 🧰 Technologies & Tools
 
 **Languages**
-
 - Java
 - Python
 - JavaScript
@@ -25,20 +32,17 @@ I'm particularly interested in software development and web applications. I'm al
 - SQL
 
 **Web Development & Frameworks**
-
 - HTML5 & CSS3
 - React
 - Django
 - .NET
 
 **Databases**
-
 - MySQL
 - Relational Database Design
 - SQL
 
 **Tools & Environment**
-
 - Git & GitHub
 - Visual Studio Code
 - NetBeans
@@ -48,15 +52,15 @@ I'm particularly interested in software development and web applications. I'm al
 
 ### 🚀 Featured Project
 
-\<p align="center">
-&#x20; \<a href="[https://immortal-duo.vercel.app/](https://immortal-duo.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Immortal_Duo-Visit_Live_Project-blue?style=for-the-badge](https://img.shields.io/badge/Immortal_Duo-Visit_Live_Project-blue?style=for-the-badge)" alt="Immortal Duo"/>
-&#x20; \</a>
-\</p>
-
-**Immortal Duo**
+#### Immortal Duo
 
 A web project I've built and deployed online.
+
+<p align="center">
+  <a href="https://immortal-duo.vercel.app/">
+    <img src="https://img.shields.io/badge/Immortal_Duo-Visit_Live_Project-blue?style=for-the-badge" alt="Immortal Duo"/>
+  </a>
+</p>
 
 🌍 [Explore the live project](https://immortal-duo.vercel.app/)
 
@@ -87,7 +91,7 @@ A web project I've built and deployed online.
 
 I'm always happy to connect with fellow developers, discuss ideas, collaborate on projects, or explore opportunities in tech.
 
-- 📧 **Email:** [khutsotakalo1@gmail.com](mailto\:khutsotakalo1@gmail.com)
+- 📧 **Email:** [khutsotakalo1@gmail.com](mailto:khutsotakalo1@gmail.com)
 - 💼 **LinkedIn:** [Khutso Takalo](https://www.linkedin.com/in/khutso-takalo-2996b2251)
 - 🐙 **GitHub:** [@Khutso-Takalo](https://github.com/Khutso-Takalo)
 
@@ -95,7 +99,11 @@ I'm always happy to connect with fellow developers, discuss ideas, collaborate o
 
 ### 📊 GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Khutso-Takalo&show_icons=true&theme=radical](https://github-readme-stats.vercel.app/api?username=Khutso-Takalo\&show_icons=true\&theme=radical)" alt="GitHub Stats"/>   \<br/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Khutso-Takalo&layout=compact&theme=radical](https://github-readme-stats.vercel.app/api/top-langs/?username=Khutso-Takalo\&layout=compact\&theme=radical)" alt="Top Languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Khutso-Takalo&show_icons=true&theme=radical" alt="GitHub Stats"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khutso-Takalo&layout=compact&theme=radical" alt="Top Languages"/>
+</p>
 
 ---
 
